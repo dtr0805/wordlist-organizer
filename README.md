@@ -27,10 +27,12 @@
 ## 效果预览
 <img width="1170" height="2532" alt="IMG_8356" src="https://github.com/user-attachments/assets/1498d6b5-cef9-4eac-9f2e-ef19b1b85c59" />
 
-## 使用技术
+## 支持设备
+使用你的AI完成，不依赖设备性能。电脑手机均可
 
+## 使用技术
 - **语义分组**：`BAAI/bge-m3` 多语种词向量 + `scikit-learn` KMeans 聚类，按中文义项实现多义词严格跨组
-- **释义来源**：ECDICT 离线词典、导出文件自带释义、本地词典，辅以在线词典兜底
+- **释义来源**：ECDICT 离线词典、导出文件自带释义、本地词典，辅以在线词典
 - **多格式导入**：Python 标准库（`csv` / `json` / `zipfile` / `sqlite3`）、`openpyxl`、`pdftotext`，支持 CSV / Excel / PDF / Anki `.apkg` 及粘贴文本
 - **排版输出**：HTML/CSS + `WeasyPrint` 生成 A4 双列 PDF，Noto 多语种字体
 - **运行环境**：Python 3.12 / 3.11，由 Markdown 提示词驱动 AI 执行
