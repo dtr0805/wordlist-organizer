@@ -43,4 +43,9 @@
 
 举个例子：你想背「考研 5500 词」，把词表交给它后，得到的不是一份长长的字母表，而是几百个按意思分好的小词组，顽固词标红、中文释义齐全，直接打印就能背。
 
-## 适用AI：推荐使用worrkbuddy
+## 适用AI：
+推荐使用worrkbuddy。部分AI可能不支持
+
+## 效果预览
+<img width="1170" height="2532" alt="IMG_8356" src="https://github.com/user-attachments/assets/1498d6b5-cef9-4eac-9f2e-ef19b1b85c59" />
+
