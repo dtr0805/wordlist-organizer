@@ -31,7 +31,7 @@
 <img width="1170" height="2532" alt="IMG_8356" src="https://github.com/user-attachments/assets/1498d6b5-cef9-4eac-9f2e-ef19b1b85c59" />
 
 ## 支持设备
-使用你的AI完成，不依赖设备性能。电脑手机均可
+使用你的AI完成，不依赖设备性能。电脑手机均可。向量模型与词典将下载到云端，不占用本地存储。
 
 ## 使用技术
 - **语义分组**：`BAAI/bge-m3` 多语种词向量 + `scikit-learn` KMeans 聚类，按中文义项实现多义词严格跨组
